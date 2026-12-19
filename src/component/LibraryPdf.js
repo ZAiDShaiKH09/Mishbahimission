@@ -8,226 +8,215 @@ export default function Library() {
 
   /* ================= BOOK DATA ================= */
 
-  const books = [
 
-  // AQAED
+const books = [
   {
     title: "Azharul Aqaed Part-1 (اظہر العقائد حصہ اول)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Aqaed",
-    image: "https://drive.google.com/thumbnail?id=1w4Z9dcwSuT-ztAKEh1av4-nHNN6jk32X&sz=w1000",
-    file: "https://drive.google.com/file/d/1w4Z9dcwSuT-ztAKEh1av4-nHNN6jk32X/view?usp=drivesdk",
+    topics: "Aqaid",
+    image: "https://drive.google.com/thumbnail?id=1tkjaYzDzz0wmYwiPZeaV2ysrDKcAkIgT&sz=w1000",
+    file: "https://drive.google.com/file/d/1w4Z9dcwSuT-ztAKEh1av4-nHNN6jk32X/view"
   },
   {
     title: "Azharul Aqaed Part-2 (اظہر العقائد حصہ دوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Aqaed",
-    image: "https://drive.google.com/thumbnail?id=1wMg6ti3AKXebZyFegssl4OifTvDwu9Sj&sz=w1000",
-    file: "https://drive.google.com/file/d/1wMg6ti3AKXebZyFegssl4OifTvDwu9Sj/view?usp=drivesdk",
+    topics: "Aqaid",
+    image: "https://drive.google.com/thumbnail?id=1QvWhwCeP3fJKEN6ewQ5Q6NuhQYxU1n-q&sz=w1000",
+    file: "https://drive.google.com/file/d/1wMg6ti3AKXebZyFegssl4OifTvDwu9Sj/view"
   },
   {
     title: "Azharul Aqaed Part-3 (اظہر العقائد حصہ سوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Aqaed",
-    image: "https://drive.google.com/thumbnail?id=1anfSGXJZ9GYb5-QVPR8ZgaZ3V9oNxJLs&sz=w1000",
-    file: "https://drive.google.com/file/d/1anfSGXJZ9GYb5-QVPR8ZgaZ3V9oNxJLs/view?usp=drivesdk",
+    topics: "Aqaid",
+    image: "https://drive.google.com/thumbnail?id=1_vWpX4lwHDCgXkNdl0KJD8j-pd7Fi8li&sz=w1000",
+    file: "https://drive.google.com/file/d/1anfSGXJZ9GYb5-QVPR8ZgaZ3V9oNxJLs/view"
   },
-
-  // AADAB
   {
     title: "Azharul Aadab Part-1 (اظہر الآداب حصہ اول)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Aadab",
-    image: "https://drive.google.com/thumbnail?id=1zwJr7iMdd5OETBbMgPbcb_SGlEckmvSD&sz=w1000",
-    file: "https://drive.google.com/file/d/1zwJr7iMdd5OETBbMgPbcb_SGlEckmvSD/view?usp=drivesdk",
+    topics: "Adab",
+    image: "https://drive.google.com/thumbnail?id=1oDXM6yQWSfLQr8Zmuj5CIcLFBge0b5DE&sz=w1000",
+    file: "https://drive.google.com/file/d/1zwJr7iMdd5OETBbMgPbcb_SGlEckmvSD/view"
   },
   {
-    title: "Aadab Part-2 (آداب حصہ دوم)",
+    title: "Azharul Aadab Part-2 (اظہر الآداب حصہ دوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Aadab",
-    image: "https://drive.google.com/thumbnail?id=1ElWHyrToDeNz6rbeXch__sbxWf0qylNi&sz=w1000",
-    file: "https://drive.google.com/file/d/1ElWHyrToDeNz6rbeXch__sbxWf0qylNi/view?usp=drivesdk",
+    topics: "Adab",
+    image: "https://drive.google.com/thumbnail?id=1BLnRTgtSKrPJDGZkFB73tA3NIowLlS0_&sz=w1000",
+    file: "https://drive.google.com/file/d/1ElWHyrToDeNz6rbeXch__sbxWf0qylNi/view"
   },
   {
     title: "Azharul Aadab Part-3 (اظہر الآداب حصہ سوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Aadab",
-    image: "https://drive.google.com/thumbnail?id=1mCS3dmTFRoZnWiyIMXpyKjQjSyR6UUvz&sz=w1000",
-    file: "https://drive.google.com/file/d/1mCS3dmTFRoZnWiyIMXpyKjQjSyR6UUvz/view?usp=drivesdk",
+    topics: "Adab",
+    image: "https://drive.google.com/thumbnail?id=12SHeUBzicOQJ0ocqqrPyClHmZIUoKRbA&sz=w1000",
+    file: "https://drive.google.com/file/d/1mCS3dmTFRoZnWiyIMXpyKjQjSyR6UUvz/view"
   },
   {
     title: "Azharul Adab (اظہر الادب)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Aadab",
-    image: "https://drive.google.com/thumbnail?id=1o2je5xZgwDdZdA2mFf7S0td5F0T_MFIv&sz=w1000",
-    file: "https://drive.google.com/file/d/1o2je5xZgwDdZdA2mFf7S0td5F0T_MFIv/view?usp=drivesdk",
+    topics: "Adab",
+    image: "https://drive.google.com/thumbnail?id=1sfnvfI7HZatM2AuiDv1cPdo3ji4HAaAM&sz=w1000",
+    file: "https://drive.google.com/file/d/1o2je5xZgwDdZdA2mFf7S0td5F0T_MFIv/view"
   },
-
-  // FIQAH
   {
     title: "Azharul Fiqah Part-1 (اظہر الفقہ حصہ اول)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Fiqah",
-    image: "https://drive.google.com/thumbnail?id=1Uz-jbtXt9KiEe8WupehOrYEHZ-VihCnF&sz=w1000",
-    file: "https://drive.google.com/file/d/1Uz-jbtXt9KiEe8WupehOrYEHZ-VihCnF/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1Oxp0r8itzdHmj7mR30MAH0E9joAKZUWV&sz=w1000",
+    file: "https://drive.google.com/file/d/1Uz-jbtXt9KiEe8WupehOrYEHZ-VihCnF/view"
   },
   {
     title: "Azharul Fiqah Part-2 (اظہر الفقہ حصہ دوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Fiqah",
-    image: "https://drive.google.com/thumbnail?id=1K2M3nTpjm7-PZHWsiFU_IzQjUPSogeDH&sz=w1000",
-    file: "https://drive.google.com/file/d/1K2M3nTpjm7-PZHWsiFU_IzQjUPSogeDH/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1JHRtEAiFn910fVWWb3Ba6TofuNTiBRJM&sz=w1000",
+    file: "https://drive.google.com/file/d/1K2M3nTpjm7-PZHWsiFU_IzQjUPSogeDH/view"
   },
   {
     title: "Azharul Fiqah Part-3 (اظہر الفقہ حصہ سوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Fiqah",
-    image: "https://drive.google.com/thumbnail?id=1dSq2mnPQqEh7sk4lq1F8ZlrZpCpBNjLy&sz=w1000",
-    file: "https://drive.google.com/file/d/1dSq2mnPQqEh7sk4lq1F8ZlrZpCpBNjLy/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1J4yuu7VZTRh-bcR5YlmURppKYm8-Nn_y&sz=w1000",
+    file: "https://drive.google.com/file/d/1dSq2mnPQqEh7sk4lq1F8ZlrZpCpBNjLy/view"
   },
   {
     title: "Azhar Usool-e-Fiqah (اظہر اصول الفقہ)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Usool-e-Fiqah",
-    image: "https://drive.google.com/thumbnail?id=1_Ri6o_lKhsQh6FM96_7YSIehulECjIIU&sz=w1000",
-    file: "https://drive.google.com/file/d/1_Ri6o_lKhsQh6FM96_7YSIehulECjIIU/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=122DbNea21MLtPex5Wn3EnE6W8oLQK3zc&sz=w1000",
+    file: "https://drive.google.com/file/d/1_Ri6o_lKhsQh6FM96_7YSIehulECjIIU/view"
   },
-
-  // SARF
   {
     title: "Azharus Sarf Part-1 (اظہر الصرف حصہ اول)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Sarf",
-    image: "https://drive.google.com/thumbnail?id=1fhtMY0T8IlrU60g7QhLLrfybjHDevT-c&sz=w1000",
-    file: "https://drive.google.com/file/d/1fhtMY0T8IlrU60g7QhLLrfybjHDevT-c/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1Jo1xDBD_r93aWqNg1b0lwvrzrAKPggDf&sz=w1000",
+    file: "https://drive.google.com/file/d/1fhtMY0T8IlrU60g7QhLLrfybjHDevT-c/view"
   },
   {
     title: "Azharus Sarf Part-2 (اظہر الصرف حصہ دوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Sarf",
-    image: "https://drive.google.com/thumbnail?id=1Q7i1IQt3LSjmzAUtU3va-8npEb9QmjNp&sz=w1000",
-    file: "https://drive.google.com/file/d/1Q7i1IQt3LSjmzAUtU3va-8npEb9QmjNp/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1uI46ntMeu3qvF6B-gG3wIMXVrbnvDdSP&sz=w1000",
+    file: "https://drive.google.com/file/d/1Q7i1IQt3LSjmzAUtU3va-8npEb9QmjNp/view"
   },
   {
     title: "Azharus Sarf Part-3 (اظہر الصرف حصہ سوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Sarf",
-    image: "https://drive.google.com/thumbnail?id=1d5EK85cODUl_D9h6nU5TjNSRfJI09mH-&sz=w1000",
-    file: "https://drive.google.com/file/d/1d5EK85cODUl_D9h6nU5TjNSRfJI09mH-/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=10AMaiykPYuebzBsmGPzpOh_mYJ7-uGS4&sz=w1000",
+    file: "https://drive.google.com/file/d/1d5EK85cODUl_D9h6nU5TjNSRfJI09mH-/view"
   },
-
-  // NAHW
   {
     title: "Azharul Nahw Part-1 (اظہر النحو حصہ اول)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Nahw",
-    image: "https://drive.google.com/thumbnail?id=1zsfOejNVdKtWo7DJGnu_kBBMNBWQwP7p&sz=w1000",
-    file: "https://drive.google.com/file/d/1zsfOejNVdKtWo7DJGnu_kBBMNBWQwP7p/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1SFCohiOi-iS33gaX-rK_NO75Z_U_S2BP&sz=w1000",
+    file: "https://drive.google.com/file/d/1zsfOejNVdKtWo7DJGnu_kBBMNBWQwP7p/view"
   },
   {
     title: "Azharul Nahw Part-2 (اظہر النحو حصہ دوم)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Nahw",
-    image: "https://drive.google.com/thumbnail?id=1YjFwFOZxp1u9Db7RdFL9AXJTCyaz3fvB&sz=w1000",
-    file: "https://drive.google.com/file/d/1YjFwFOZxp1u9Db7RdFL9AXJTCyaz3fvB/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1MiXLgHwmtRrRKUHZ7wP-H-XQzvZwaHWs&sz=w1000",
+    file: "https://drive.google.com/file/d/1YjFwFOZxp1u9Db7RdFL9AXJTCyaz3fvB/view"
   },
-
-  // OTHER BOOKS
   {
     title: "Azhar English Teacher (اظہر انگلش ٹیچر)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "English",
-    image: "https://drive.google.com/thumbnail?id=1n7xGXoKilmZ6sf50N8FU-Vc0tqPLBkAL&sz=w1000",
-    file: "https://drive.google.com/file/d/1n7xGXoKilmZ6sf50N8FU-Vc0tqPLBkAL/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1Q1LLLWPjrXC8Izfxo-1nvn1G1HhX8-o_&sz=w1000",
+    file: "https://drive.google.com/file/d/1n7xGXoKilmZ6sf50N8FU-Vc0tqPLBkAL/view"
   },
   {
     title: "Azharut Tarakeeb (اظہر التراکیب)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Arabic Grammar",
-    image: "https://drive.google.com/thumbnail?id=1MYJXv6TfAWzWEpZZgxEgRviGSHBPfCM0&sz=w1000",
-    file: "https://drive.google.com/file/d/1MYJXv6TfAWzWEpZZgxEgRviGSHBPfCM0/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=13oPj6dC-zsoWY4W04AN307_hxe6hI1c8&sz=w1000",
+    file: "https://drive.google.com/file/d/1MYJXv6TfAWzWEpZZgxEgRviGSHBPfCM0/view"
   },
   {
     title: "Azharul Faraez (اظہر الفرائض)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Islamic Inheritance",
-    image: "https://drive.google.com/thumbnail?id=1mNmWp4gYlIQXskuE3VZWi8CbkQbuKds_&sz=w1000",
-    file: "https://drive.google.com/file/d/1mNmWp4gYlIQXskuE3VZWi8CbkQbuKds_/view?usp=drivesdk",
+    topics: "Faraez",
+    image: "https://drive.google.com/thumbnail?id=1oy1xaXXAs78fj2eNPcIko0IuSyI0GBt-&sz=w1000",
+    file: "https://drive.google.com/file/d/1mNmWp4gYlIQXskuE3VZWi8CbkQbuKds_/view"
   },
   {
     title: "Azharul Qawaed (اظہر القواعد)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
-    topics: "Arabic Grammar",
-    image: "https://drive.google.com/thumbnail?id=1zvzxjUlCHFRFeVw3ImIYCkSOfSyhzJtK&sz=w1000",
-    file: "https://drive.google.com/file/d/1zvzxjUlCHFRFeVw3ImIYCkSOfSyhzJtK/view?usp=drivesdk",
+    topics: "Qawaed",
+    image: "https://drive.google.com/thumbnail?id=18zI74bgQhI5Ibib139X4H4QovT45BErH&sz=w1000",
+    file: "https://drive.google.com/file/d/1zvzxjUlCHFRFeVw3ImIYCkSOfSyhzJtK/view"
   },
   {
     title: "Azharul Mantiq Part-1 (اظہر المنطق حصہ اول)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Mantiq",
-    image: "https://drive.google.com/thumbnail?id=1gIOY-bHRcAJBhb11CFt7Q99ubpsADSzC&sz=w1000",
-    file: "https://drive.google.com/file/d/1gIOY-bHRcAJBhb11CFt7Q99ubpsADSzC/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1VtQdGCGDCy-uQcWxFPdlbPSYXPmvODW9&sz=w1000",
+    file: "https://drive.google.com/file/d/1gIOY-bHRcAJBhb11CFt7Q99ubpsADSzC/view"
   },
   {
     title: "Azharul Arbia (اظہر العربیہ)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Arabic",
-    image: "https://drive.google.com/thumbnail?id=1igW9KgeKr5OuhYNvtCfE4yU4SJsCDQ1U&sz=w1000",
-    file: "https://drive.google.com/file/d/1igW9KgeKr5OuhYNvtCfE4yU4SJsCDQ1U/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1er9780b_JqT0eGZoQwCaL_Bzw2toD0W1&sz=w1000",
+    file: "https://drive.google.com/file/d/1igW9KgeKr5OuhYNvtCfE4yU4SJsCDQ1U/view"
   },
   {
     title: "Misbahut Tawarikh (مصباح التواریخ)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Islamic History",
-    image: "https://drive.google.com/thumbnail?id=14XxHXiPGMo9Ymt55uYmiN6p81Hi7L1Yo&sz=w1000",
-    file: "https://drive.google.com/file/d/14XxHXiPGMo9Ymt55uYmiN6p81Hi7L1Yo/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1AnkYqsNWMYQ8wfQtP3oc08IKiJZZ8Bsj&sz=w1000",
+    file: "https://drive.google.com/file/d/14XxHXiPGMo9Ymt55uYmiN6p81Hi7L1Yo/view"
   },
   {
     title: "Azhrut Tajvid (اظہر التجوید)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Tajweed",
-    image: "https://drive.google.com/thumbnail?id=1k40hYpgRf7suATWWiHzuLqRt5x8c4TRm&sz=w1000",
-    file: "https://drive.google.com/file/d/1k40hYpgRf7suATWWiHzuLqRt5x8c4TRm/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1i7htNB9rYjORDXB_lqEW3hQH0Y3dKSOX&sz=w1000",
+    file: "https://drive.google.com/file/d/1k40hYpgRf7suATWWiHzuLqRt5x8c4TRm/view"
   },
   {
     title: "Azhar Usool-e-Hadith (اظہر اصول الحدیث)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Hadith",
-    image: "https://drive.google.com/thumbnail?id=1GYMrhOejhdzAnrBHQQoIwzSM_AWwdQR4&sz=w1000",
-    file: "https://drive.google.com/file/d/1GYMrhOejhdzAnrBHQQoIwzSM_AWwdQR4/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1C5DF9TluN89o_MOr1Iu2fXPY6ddYdJtx&sz=w1000",
+    file: "https://drive.google.com/file/d/1GYMrhOejhdzAnrBHQQoIwzSM_AWwdQR4/view"
   },
   {
     title: "Azharut Tafasir (اظہر التفاسیر)",
     author: "Allama Yunus Misbahi Sahab",
     language: "Urdu",
     topics: "Tafsir",
-    image: "https://drive.google.com/thumbnail?id=1crfdowP27hgIMwSJ8RhroHDEybzQZm1d&sz=w1000",
-    file: "https://drive.google.com/file/d/1crfdowP27hgIMwSJ8RhroHDEybzQZm1d/view?usp=drivesdk",
+    image: "https://drive.google.com/thumbnail?id=1rox51RD2TKk2OeaqKRJVbAIssoGy08xH&sz=w1000",
+    file: "https://drive.google.com/file/d/1crfdowP27hgIMwSJ8RhroHDEybzQZm1d/view"
   },
   
 
