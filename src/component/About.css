@@ -1,0 +1,32 @@
+.about-section {
+  background: linear-gradient(to right, #f8f9fa, #e9f5ec);
+}
+
+.custom-accordion .accordion-button {
+  background-color: #f0fdf4;
+  font-weight: 600;
+  color: #146c43;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  background-color: #198754;
+  color: white;
+}
+
+.custom-accordion .accordion-item {
+  transition: transform 0.3s ease;
+}
+
+.custom-accordion .accordion-item:hover {
+  transform: translateY(-5px);
+}
+
+.donation-box {
+  background: linear-gradient(135deg, #198754, #14532d);
+}
+
+.donation-box button:hover {
+  background-color: #198754;
+  color: white;
+  transition: 0.3s;
+}

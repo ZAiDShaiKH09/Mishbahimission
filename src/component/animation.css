@@ -1,0 +1,595 @@
+/* ==========================================================
+   MISBAHI WELFARE MISSION
+   PREMIUM ISLAMIC ANIMATION SYSTEM
+==========================================================*/
+
+/* ==========================================
+   FADE ANIMATIONS
+========================================== */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.fade-in{
+    animation:fadeIn .8s ease forwards;
+}
+
+.fade-delay-1{
+    animation-delay:.2s;
+}
+
+.fade-delay-2{
+    animation-delay:.4s;
+}
+
+.fade-delay-3{
+    animation-delay:.6s;
+}
+
+/* ==========================================
+   ZOOM
+========================================== */
+
+@keyframes zoomIn{
+
+    from{
+        opacity:0;
+        transform:scale(.85);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+.zoom-in{
+
+    animation:zoomIn .7s ease;
+
+}
+
+/* ==========================================
+   FLOATING
+========================================== */
+
+@keyframes floating{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+.float{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+/* ==========================================
+   GLOW
+========================================== */
+
+@keyframes glow{
+
+0%{
+
+box-shadow:0 0 0 rgba(200,166,78,0);
+
+}
+
+50%{
+
+box-shadow:
+
+0 0 18px rgba(200,166,78,.45),
+
+0 0 40px rgba(200,166,78,.25);
+
+}
+
+100%{
+
+box-shadow:0 0 0 rgba(200,166,78,0);
+
+}
+
+}
+
+.glow{
+
+animation:glow 3s infinite;
+
+}
+
+/* ==========================================
+   ISLAMIC SHIMMER
+========================================== */
+
+@keyframes shimmer{
+
+0%{
+
+background-position:-600px 0;
+
+}
+
+100%{
+
+background-position:600px 0;
+
+}
+
+}
+
+.shimmer{
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.35),
+transparent
+);
+
+background-size:600px 100%;
+
+animation:shimmer 3s infinite linear;
+
+}
+
+/* ==========================================
+   CARD HOVER
+========================================== */
+
+.card{
+
+transition:
+
+transform .35s,
+
+box-shadow .35s,
+
+border-color .35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+
+0 20px 45px rgba(0,0,0,.18);
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.btn{
+
+transition:
+
+all .35s ease;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+.btn::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:60%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.45),
+
+transparent
+
+);
+
+transition:.7s;
+
+}
+
+.btn:hover::before{
+
+left:150%;
+
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.nav-link{
+
+transition:
+
+all .3s ease;
+
+}
+
+.nav-link:hover{
+
+transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   DROPDOWN
+========================================== */
+
+.dropdown-menu{
+
+animation:dropdownFade .35s ease;
+
+transform-origin:top;
+
+}
+
+@keyframes dropdownFade{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(15px)
+
+scale(.95);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0)
+
+scale(1);
+
+}
+
+}
+
+/* ==========================================
+   IMAGE HOVER
+========================================== */
+
+img{
+
+transition:
+
+transform .45s,
+
+filter .45s;
+
+}
+
+img:hover{
+
+transform:scale(1.05);
+
+filter:brightness(1.06);
+
+}
+
+/* ==========================================
+   FEATURE ICON
+========================================== */
+
+.feature-icon{
+
+transition:.4s;
+
+}
+
+.feature-icon:hover{
+
+transform:
+
+rotate(-8deg)
+
+scale(1.18);
+
+color:var(--gold);
+
+}
+
+/* ==========================================
+   GOLD ROTATE
+========================================== */
+
+@keyframes rotateSlow{
+
+from{
+
+transform:rotate(0);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+.rotate-slow{
+
+animation:rotateSlow 18s linear infinite;
+
+}
+
+/* ==========================================
+   PULSE
+========================================== */
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.06);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+.pulse{
+
+animation:pulse 2.5s infinite;
+
+}
+
+/* ==========================================
+   RIPPLE BUTTON
+========================================== */
+
+.btn-ripple{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.btn-ripple::after{
+
+content:"";
+
+position:absolute;
+
+width:12px;
+
+height:12px;
+
+background:#fff;
+
+border-radius:50%;
+
+opacity:0;
+
+transform:scale(1);
+
+}
+
+.btn-ripple:hover::after{
+
+animation:ripple .8s;
+
+}
+
+@keyframes ripple{
+
+0%{
+
+opacity:.6;
+
+transform:scale(1);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:scale(30);
+
+}
+
+}
+
+/* ==========================================
+   SECTION APPEAR
+========================================== */
+
+.section{
+
+opacity:0;
+
+transform:translateY(40px);
+
+animation:fadeIn .8s ease forwards;
+
+}
+
+/* ==========================================
+   MOSQUE BORDER GLOW
+========================================== */
+
+.islamic-border{
+
+position:relative;
+
+}
+
+.islamic-border::before{
+
+content:"";
+
+position:absolute;
+
+inset:-2px;
+
+border-radius:inherit;
+
+padding:2px;
+
+background:
+
+linear-gradient(
+
+45deg,
+
+var(--gold),
+
+transparent,
+
+var(--gold)
+
+);
+
+-webkit-mask:
+
+linear-gradient(#fff 0 0) content-box,
+
+linear-gradient(#fff 0 0);
+
+-webkit-mask-composite:xor;
+
+mask-composite:exclude;
+
+animation:borderMove 5s linear infinite;
+
+}
+
+@keyframes borderMove{
+
+0%{
+
+filter:hue-rotate(0);
+
+}
+
+100%{
+
+filter:hue-rotate(40deg);
+
+}
+
+}
+
+/* ==========================================
+   ARABIC TITLE EFFECT
+========================================== */
+
+.arabic-title{
+
+animation:
+
+fadeIn 1s ease,
+
+glow 4s infinite;
+
+}
+
+/* ==========================================
+   SCROLL INDICATOR
+========================================== */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+/* ==========================================
+   LOADER
+========================================== */
+
+.loader{
+
+width:60px;
+
+height:60px;
+
+border:6px solid #eee;
+
+border-top:6px solid var(--gold);
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+margin:auto;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+}

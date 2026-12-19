@@ -1,0 +1,752 @@
+/* =========================================================
+   MISBAHI LIBRARY AUDIO
+   PREMIUM ISLAMIC BOOK COLLECTION
+========================================================= */
+
+
+/* =========================================================
+   MAIN PAGE
+========================================================= */
+
+.library-audio-page {
+  position: relative;
+  min-height: 100vh;
+  padding: 70px 0;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(207, 167, 57, 0.10),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 90%,
+      rgba(72, 102, 59, 0.12),
+      transparent 30%
+    ),
+    #f8f6ef;
+
+  color: #2d4727;
+}
+
+
+/* =========================================================
+   ISLAMIC PATTERN
+========================================================= */
+
+.library-audio-page::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  opacity: 0.045;
+
+  background-image:
+    linear-gradient(
+      30deg,
+      #48663b 12%,
+      transparent 12.5%,
+      transparent 87%,
+      #48663b 87.5%
+    ),
+    linear-gradient(
+      150deg,
+      #48663b 12%,
+      transparent 12.5%,
+      transparent 87%,
+      #48663b 87.5%
+    );
+
+  background-size: 70px 120px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.library-audio-page .container {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.library-audio-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+
+/* =========================================================
+   BISMILLAH
+========================================================= */
+
+.library-audio-bismillah {
+  margin-bottom: 12px;
+
+  color: #cfa739;
+
+  font-family: "Amiri", serif;
+
+  font-size: 23px;
+
+  font-weight: 700;
+
+  direction: rtl;
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+.library-audio-title {
+  margin: 0;
+
+  color: #2d4727;
+
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: clamp(2.7rem, 5vw, 4.5rem);
+
+  font-weight: 700;
+
+  line-height: 1.1;
+}
+
+
+/* =========================================================
+   ARABIC TITLE
+========================================================= */
+
+.library-audio-arabic-title {
+  margin: 8px 0 15px;
+
+  color: #48663b;
+
+  font-family: "Amiri", serif;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+
+  font-weight: 700;
+
+  direction: rtl;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.library-audio-divider {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 15px;
+
+  margin: 20px auto;
+}
+
+
+.library-audio-divider::before,
+.library-audio-divider::after {
+  content: "";
+
+  width: 90px;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #cfa739
+  );
+}
+
+
+.library-audio-divider::after {
+  background: linear-gradient(
+    90deg,
+    #cfa739,
+    transparent
+  );
+}
+
+
+.library-audio-divider i {
+  color: #cfa739;
+
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.library-audio-description {
+  max-width: 650px;
+
+  margin: 0 auto;
+
+  color: #65705f;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   BOOK GRID
+========================================================= */
+
+.library-audio-books {
+  position: relative;
+}
+
+
+/* =========================================================
+   BOOK CARD
+========================================================= */
+
+.library-audio-card {
+  position: relative;
+
+  height: 100%;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(207, 167, 57, 0.22);
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.96),
+      rgba(248, 246, 239, 0.92)
+    );
+
+  box-shadow:
+    0 10px 35px rgba(45, 71, 39, 0.08);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+
+.library-audio-card:hover {
+  transform: translateY(-10px);
+
+  border-color: rgba(207, 167, 57, 0.65);
+
+  box-shadow:
+    0 20px 50px rgba(45, 71, 39, 0.16);
+}
+
+
+/* =========================================================
+   GOLD TOP BORDER
+========================================================= */
+
+.library-audio-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 4px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #cfa739,
+      transparent
+    );
+}
+
+
+/* =========================================================
+   BOOK ICON
+========================================================= */
+
+.library-audio-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 75px;
+  height: 75px;
+
+  margin: 28px auto 10px;
+
+  border: 1px solid rgba(207, 167, 57, 0.45);
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2d4727,
+      #48663b
+    );
+
+  color: #cfa739;
+
+  font-size: 30px;
+
+  box-shadow:
+    0 8px 22px rgba(45, 71, 39, 0.18);
+
+  transition:
+    transform 0.4s ease;
+}
+
+
+.library-audio-card:hover .library-audio-icon {
+  transform: scale(1.08) rotate(5deg);
+}
+
+
+/* =========================================================
+   CARD BODY
+========================================================= */
+
+.library-audio-card-body {
+  padding: 25px;
+}
+
+
+/* =========================================================
+   BOOK NAME
+========================================================= */
+
+.library-audio-book-name {
+  margin: 10px 0 25px;
+
+  color: #2d4727;
+
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 28px;
+
+  font-weight: 700;
+
+  text-align: center;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   DETAILS
+========================================================= */
+
+.library-audio-details {
+  margin-bottom: 20px;
+}
+
+
+.library-audio-detail {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 16px;
+}
+
+
+/* =========================================================
+   DETAIL ICON
+========================================================= */
+
+.library-audio-detail-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 38px;
+  height: 38px;
+
+  border-radius: 9px;
+
+  background: rgba(207, 167, 57, 0.10);
+
+  color: #cfa739;
+
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   DETAIL TEXT
+========================================================= */
+
+.library-audio-detail-label {
+  display: block;
+
+  color: #2d4727;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.8px;
+}
+
+
+.library-audio-detail-value {
+  margin: 2px 0 0;
+
+  color: #65705f;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.library-audio-card-divider {
+  height: 1px;
+
+  margin: 22px 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(207, 167, 57, 0.5),
+      transparent
+    );
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.library-audio-section-title {
+  margin-bottom: 10px;
+
+  color: #2d4727;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+
+.library-audio-section-title i {
+  color: #cfa739;
+
+  font-size: 15px;
+}
+
+
+/* =========================================================
+   AUDIO LISTEN BUTTON
+========================================================= */
+
+.library-audio-listen {
+  width: 100%;
+
+  min-height: 46px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2d4727,
+      #48663b
+    );
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  box-shadow:
+    0 5px 15px rgba(45, 71, 39, 0.15);
+
+  transition: all 0.3s ease;
+}
+
+
+.library-audio-listen:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 22px rgba(45, 71, 39, 0.25);
+
+  color: white;
+}
+
+
+/* =========================================================
+   AUDIO DOWNLOAD
+========================================================= */
+
+.library-audio-download {
+  width: 100%;
+
+  min-height: 46px;
+
+  border: 1px solid #48663b;
+
+  border-radius: 9px;
+
+  background: transparent;
+
+  color: #2d4727;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+
+.library-audio-download:hover {
+  transform: translateY(-2px);
+
+  background: #48663b;
+
+  color: white;
+}
+
+
+/* =========================================================
+   PDF READ BUTTON
+========================================================= */
+
+.library-audio-pdf-read {
+  width: 100%;
+
+  min-height: 46px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #cfa739,
+      #b58e25
+    );
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  box-shadow:
+    0 5px 15px rgba(207, 167, 57, 0.18);
+
+  transition: all 0.3s ease;
+}
+
+
+.library-audio-pdf-read:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 22px rgba(207, 167, 57, 0.28);
+
+  color: white;
+}
+
+
+/* =========================================================
+   PDF DOWNLOAD
+========================================================= */
+
+.library-audio-pdf-download {
+  width: 100%;
+
+  min-height: 46px;
+
+  border: 1px solid #cfa739;
+
+  border-radius: 9px;
+
+  background: transparent;
+
+  color: #9d7817;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+
+.library-audio-pdf-download:hover {
+  transform: translateY(-2px);
+
+  background: #cfa739;
+
+  color: white;
+}
+
+
+/* =========================================================
+   LIKE / SHARE
+========================================================= */
+
+.library-audio-social {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 25px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(45, 71, 39, 0.10);
+}
+
+
+.library-audio-like,
+.library-audio-share {
+  flex: 1;
+
+  min-height: 40px;
+
+  border: 1px solid rgba(45, 71, 39, 0.15);
+
+  border-radius: 9px;
+
+  background: #f8f6ef;
+
+  color: #2d4727;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+
+.library-audio-like:hover {
+  border-color: #cfa739;
+
+  color: #cfa739;
+
+  transform: translateY(-2px);
+}
+
+
+.library-audio-share:hover {
+  border-color: #48663b;
+
+  background: #48663b;
+
+  color: white;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 991px) {
+
+  .library-audio-page {
+    padding: 55px 0;
+  }
+
+}
+
+
+@media (max-width: 767px) {
+
+  .library-audio-page {
+    padding: 45px 0;
+  }
+
+  .library-audio-header {
+    margin-bottom: 40px;
+  }
+
+  .library-audio-title {
+    font-size: 2.8rem;
+  }
+
+  .library-audio-arabic-title {
+    font-size: 2.2rem;
+  }
+
+  .library-audio-description {
+    padding: 0 20px;
+  }
+
+}
+
+
+@media (max-width: 575px) {
+
+  .library-audio-page {
+    padding: 40px 0;
+  }
+
+  .library-audio-title {
+    font-size: 2.4rem;
+  }
+
+  .library-audio-arabic-title {
+    font-size: 2rem;
+  }
+
+  .library-audio-card-body {
+    padding: 20px;
+  }
+
+  .library-audio-book-name {
+    font-size: 25px;
+  }
+
+}

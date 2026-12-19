@@ -1,0 +1,158 @@
+/* ==========================================================
+   MISBAHI WELFARE MISSION
+   Navbar.css
+   Production-ready premium navbar foundation
+   ========================================================== */
+
+/* ---------- Navbar ---------- */
+.navbar{
+  position:relative;
+  top:0;
+  z-index:1080;
+  padding:.85rem 0;
+  background:linear-gradient(135deg,rgba(105, 90, 4, 0.95),rgba(145, 198, 21, 0.94));
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(200,166,78,.25);
+  transition:all .35s ease;
+  box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+.navbar.scrolled{
+  padding:.55rem 0;
+  box-shadow:0 14px 36px rgba(0,0,0,.18);
+}
+.navbar::before{
+  content:"";
+  position:absolute;
+  left:0;top:0;
+  width:100%;height:2px;
+  background:linear-gradient(90deg,transparent,#C8A64E,transparent);
+}
+.navbar-brand{
+  font-family:"Cinzel",serif;
+  color:#fff!important;
+  font-size:1.7rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+}
+.navbar-brand img{
+  height:52px;
+  transition:.35s;
+}
+.navbar-brand:hover img{transform:rotate(-4deg) scale(1.06);}
+.navbar-nav{gap:.35rem;}
+.nav-link{
+  position:relative;
+  color:#fff!important;
+  font-family:"Poppins",sans-serif;
+  font-weight:500;
+  padding:.8rem 1rem!important;
+  border-radius:999px;
+  transition:all .3s ease;
+}
+.nav-link::after{
+  content:"";
+  position:absolute;
+  left:18px;right:18px;
+  bottom:8px;
+  height:2px;
+  background:#C8A64E;
+  transform:scaleX(0);
+  transform-origin:center;
+  transition:transform .3s ease;
+}
+.nav-link:hover,
+.nav-link.active{
+  color:#E8D8A5!important;
+  background:rgba(255,255,255,.08);
+}
+.nav-link:hover::after,
+.nav-link.active::after{transform:scaleX(1);}
+.dropdown-menu{
+  --bs-dropdown-bg: #0B5D3B;
+  --bs-dropdown-color: #d53535;
+  --bs-dropdown-link-color: #1b6478;
+  --bs-dropdown-link-hover-bg: rgba(200,166,78,.15);
+  --bs-dropdown-link-hover-color: #E8D8A5;
+  --bs-dropdown-border-color: rgba(200,166,78,.25);
+  background-color: #7a3a14 !important;
+  background: #bcad74 !important;
+
+  border: none;
+  border-radius: 18px;
+  padding: .8rem;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 20px 50px rgba(0,0,0,.15);
+  animation: fadeDown .25s ease;
+}
+.dropdown-item{
+  color:#9816de;
+  border-radius:12px;
+  padding:.7rem 1rem;
+  transition:.25s;
+}
+
+.dropdown-item:hover{
+  background:rgba(200,166,78,.15);
+  color:#E8D8A5;
+}
+.navbar-toggler{
+  border:none;
+  box-shadow:none!important;
+}
+.navbar-toggler-icon{
+  filter:invert(1);
+}
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-10px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@media (max-width:991.98px){
+  .navbar-collapse{
+    margin-top:1rem;
+    padding:1rem;
+    border-radius:18px;
+    background:rgba(6,58,37,.98);
+  }
+  .navbar-nav{gap:.2rem;}
+  .nav-link{padding:.9rem 1rem!important;}
+}
+
+/* ===== Mobile Menu Background ===== */
+
+@media (max-width:991.98px){
+
+    .navbar-collapse{
+        background: #bfc80f !important;
+        border: 1px solid #8fb08b;
+        border-radius: 18px;
+        box-shadow: 0 12px 30px rgba(0,0,0,.15);
+    }
+
+    .navbar-nav .nav-link{
+        color: #2d4727 !important;
+    }
+
+    .navbar-nav .nav-link:hover{
+        background: rgba(72,102,59,.12);
+        color: #48663b !important;
+    }
+
+    .dropdown-menu{
+        background: #cfe3c7 !important;
+        border: 1px solid #9bb892;
+    }
+
+    .dropdown-item{
+        color: #2d4727 !important;
+    }
+
+    .dropdown-item:hover{
+        background: #48663b !important;
+        color: #fff !important;
+    }
+}
