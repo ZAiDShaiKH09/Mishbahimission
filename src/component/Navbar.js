@@ -71,7 +71,7 @@ export default function Navbar() {
                 <li>
                   <Link className="dropdown-item" to="/library/pdf">
                     <i className="bi bi-file-earmark-pdf me-2"></i>
-                    Book Collection
+                    Book Collection1
                   </Link>
                 </li>
 
